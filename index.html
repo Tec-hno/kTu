@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KTU e-Gov Platform</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #ffffff;
+            color: #555;
+        }
+
+        .page {
+            width: 100%;
+            min-height: 100vh;
+            overflow: hidden;
+        }
+
+        /* ---------------- HEADER ---------------- */
+
+        .header {
+            height: 98px;
+            background: #f7f7f7;
+            display: flex;
+            align-items: flex-start;
+            position: relative;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .logo {
+            width: 85px;
+            height: auto;
+            margin-left: 30px;
+            margin-top: 5px;
+        }
+
+        .header-title {
+            margin-left: 12px;
+            margin-top: 23px;
+            color: #3673ae;
+            font-size: 42px;
+            font-weight: 400;
+            line-height: 1.1;
+        }
+
+        .university-title {
+            position: absolute;
+            left: 30px;
+            top: 90px;
+            z-index: 2;
+
+            color: #3673ae;
+            font-size: 39px;
+            font-weight: 400;
+        }
+
+
+        /* ---------------- BLUE AREA ---------------- */
+
+        .blue-area {
+            background: #70a8e7;
+            min-height: 1450px;
+            width: calc(100% - 65px);
+            margin-left: 33px;
+            margin-right: 32px;
+
+            position: relative;
+            padding-top: 770px;
+        }
+
+
+        /* ---------------- LOGIN SECTION ---------------- */
+
+        .login-section {
+            width: 100%;
+            background: #ffffff;
+            min-height: 580px;
+            padding: 55px 55px 35px;
+        }
+
+        .sign-in {
+            position: absolute;
+            top: 765px;
+            left: 65px;
+
+            color: white;
+            font-size: 46px;
+            font-weight: bold;
+        }
+
+        .form-container {
+            max-width: 725px;
+            margin: 0 auto;
+        }
+
+        .form-group {
+            margin-bottom: 38px;
+        }
+
+        label {
+            display: block;
+            color: #3976b5;
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+
+        input {
+            width: 100%;
+            height: 72px;
+
+            border: 2px solid #d5e1ed;
+            border-radius: 8px;
+
+            padding: 0 15px;
+
+            font-size: 25px;
+            color: #555;
+
+            outline: none;
+        }
+
+        input:focus {
+            border-color: #4fc3d5;
+            box-shadow: 0 0 8px rgba(64, 190, 210, 0.35);
+        }
+
+        input::placeholder {
+            color: #999;
+        }
+
+
+        /* ---------------- LOGIN BUTTON ---------------- */
+
+        .login-button {
+            width: 100%;
+            height: 72px;
+
+            border: none;
+            border-radius: 8px;
+
+            background: #5cb85c;
+            color: white;
+
+            font-size: 28px;
+
+            cursor: pointer;
+
+            margin-top: 5px;
+
+            transition: background 0.2s;
+        }
+
+        .login-button:hover {
+            background: #4cae4c;
+        }
+
+        .login-button:active {
+            transform: scale(0.99);
+        }
+
+
+        /* ---------------- FORGOT PASSWORD ---------------- */
+
+        .forgot {
+            display: block;
+
+            text-align: right;
+
+            margin-top: 52px;
+
+            color: #4b88bd;
+            font-size: 24px;
+
+            text-decoration: none;
+        }
+
+        .forgot:hover {
+            text-decoration: underline;
+        }
+
+
+        /* ---------------- FOOTER ---------------- */
+
+        .footer {
+            position: absolute;
+
+            bottom: 0;
+            left: 0;
+
+            width: 100%;
+
+            height: 230px;
+
+            background: #147eaa;
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+
+            padding-top: 25px;
+        }
+
+        .copyright {
+            color: white;
+            font-size: 25px;
+            text-align: center;
+        }
+
+        .website-button {
+            margin-top: 55px;
+
+            width: 240px;
+            height: 65px;
+
+            border-radius: 40px;
+
+            border: 2px solid #24c9ed;
+
+            background: transparent;
+
+            color: white;
+
+            font-size: 24px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+
+        /* ---------------- RESPONSIVE ---------------- */
+
+        @media (max-width: 700px) {
+
+            .header {
+                height: 85px;
+            }
+
+            .logo {
+                width: 65px;
+                margin-left: 15px;
+            }
+
+            .header-title {
+                font-size: 25px;
+                margin-top: 22px;
+            }
+
+            .university-title {
+                font-size: 25px;
+                left: 20px;
+                top: 78px;
+            }
+
+            .blue-area {
+                width: calc(100% - 30px);
+                margin-left: 15px;
+                margin-right: 15px;
+
+                padding-top: 500px;
+                min-height: 1100px;
+            }
+
+            .sign-in {
+                top: 495px;
+                left: 30px;
+                font-size: 34px;
+            }
+
+            .login-section {
+                padding: 40px 25px;
+            }
+
+            label {
+                font-size: 21px;
+            }
+
+            input {
+                height: 60px;
+                font-size: 19px;
+            }
+
+            .login-button {
+                height: 60px;
+                font-size: 22px;
+            }
+
+            .forgot {
+                font-size: 19px;
+            }
+
+            .copyright {
+                font-size: 16px;
+            }
+
+            .website-button {
+                width: 210px;
+                height: 55px;
+                font-size: 19px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="page">
+
+        <!-- HEADER -->
+        <header class="header">
+
+            <img
+                src="ktu-logo.png"
+                alt="KTU Logo"
+                class="logo"
+            >
+
+            <div class="header-title">
+                e-Gov Platform for APJ Abdul Kalam
+            </div>
+
+            <div class="university-title">
+                Technological University
+            </div>
+
+        </header>
+
+
+        <!-- BLUE MAIN AREA -->
+        <main class="blue-area">
+
+            <h1 class="sign-in">
+                Sign In
+            </h1>
+
+
+            <!-- LOGIN FORM -->
+            <section class="login-section">
+
+                <div class="form-container">
+
+                    <form>
+
+                        <div class="form-group">
+                            <label for="username">
+                                Username
+                            </label>
+
+                            <input
+                                type="text"
+                                id="username"
+                                name="username"
+                                placeholder="Enter username"
+                            >
+                        </div>
+
+
+                        <div class="form-group">
+                            <label for="password">
+                                Password
+                            </label>
+
+                            <input
+                                type="password"
+                                id="password"
+                                name="password"
+                                placeholder="Enter password"
+                            >
+                        </div>
+
+
+                        <!-- LOGIN BUTTON -->
+                        <button
+                            type="button"
+                            class="login-button"
+                            onclick="playLoginAudio()">
+                            Login
+                        </button>
+
+                    </form>
+
+
+                    <a href="#" class="forgot">
+                        Forgot password?
+                    </a>
+
+                </div>
+
+            </section>
+
+
+            <!-- FOOTER -->
+            <footer class="footer">
+
+                <div class="copyright">
+                    Copyright ©APJ Abdul Kalam Technological University 2014.
+                </div>
+
+                <div class="website-button">
+                    app.ktu.edu.in
+                </div>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+
+    <!-- AUDIO FILE -->
+    <audio id="loginAudio" src="sound.mp3"></audio>
+
+
+    <!-- JAVASCRIPT -->
+    <script>
+        function playLoginAudio() {
+
+            const audio = document.getElementById("loginAudio");
+
+            // Start from the beginning every time
+            audio.currentTime = 0;
+
+            // Play the audio
+            audio.play();
+        }
+    </script>
+
+</body>
+</html>
